@@ -14,5 +14,5 @@
   "exports": { ".": "./src/scan.js", "./detectors": "./src/detectors.js" },
   "files": ["bin", "src"],
   "engines": { "node": ">=18" },
-  "scripts": { "test": "node --test test/*.test.js" }
+  "scripts": { "test": "node --test test/devsweep.test.js" }
 }

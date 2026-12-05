@@ -1,0 +1,18 @@
+{
+  "name": "devsweep",
+  "version": "1.0.0",
+  "description": "Free up gigabytes: find and delete regenerable build & dependency folders (node_modules, target, .venv, Pods, .gradle, build, __pycache__ and 30+ more) across all your projects. Safe by default, zero dependencies.",
+  "keywords": ["disk-space", "cleanup", "node-modules", "npkill", "cargo", "venv", "gradle", "cocoapods", "cli", "developer-tools", "storage", "clean"],
+  "license": "MIT",
+  "author": "Dhruv Bharti",
+  "repository": { "type": "git", "url": "git+https://github.com/dhruvbharti6060/devsweep.git" },
+  "homepage": "https://github.com/dhruvbharti6060/devsweep#readme",
+  "bugs": "https://github.com/dhruvbharti6060/devsweep/issues",
+  "type": "module",
+  "bin": { "devsweep": "./bin/devsweep.js" },
+  "main": "./src/scan.js",
+  "exports": { ".": "./src/scan.js", "./detectors": "./src/detectors.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
